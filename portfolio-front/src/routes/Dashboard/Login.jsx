@@ -1,4 +1,5 @@
 import './login.css';
+import { logoBranca } from '../../assets/imgs';
 import { Link } from 'react-router';
 
 const Login = () => {
@@ -13,7 +14,7 @@ const Login = () => {
           <div className="col-lg-5 d-none d-lg-flex flex-column justify-content-between p-5 brand-panel-litera">
             
             {/* Logo */}
-            <img src="src\assets\imgs\logo-branca.png" alt="Logo Litera" className="logo mb-3 icon-logo" />
+            <img src={logoBranca} alt="Logo Litera" className="logo mb-3 icon-logo" />
 
             {/* Frase de Impacto */}
             <div className="z-1 position-relative mt-5">

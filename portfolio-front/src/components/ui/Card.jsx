@@ -1,5 +1,6 @@
 import { useState } from "react";
 import CardSkeleton from "./CardSkeleton";
+import { resolveImageUrl } from "../../assets/imgs";
 
 /**
  * Componente de Card adaptado para receber dados do banco de dados (via API).
@@ -75,7 +76,7 @@ const Card = ({
     text ??
     "Sem descrição cadastrada para este projeto.";
   const cardImage =
-    proj.imageSrc ?? proj.imagem ?? imageSrc ?? "";
+    resolveImageUrl(proj.imageSrc ?? proj.imagem ?? imageSrc ?? "");
   const cardLink =
     proj.linkUrl ?? proj.link ?? link ?? linkUrl ?? "#";
   const cardLinkText =

@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import NavItem from "./NavItem";
 import { Link } from "react-router";
+import { logoBranca } from "../../../../assets/imgs";
 import './navbar.css';
 
 const NavBar = () => {
@@ -37,7 +38,7 @@ const NavBar = () => {
       <div className="container">
 
         <Link to="/" className="navbar-brand">
-          <img src="src\assets\imgs\logo-branca.png" className="navbar-logo" alt="Logo" />
+          <img src={logoBranca} className="navbar-logo" alt="Logo" />
         </Link>
 
         <button

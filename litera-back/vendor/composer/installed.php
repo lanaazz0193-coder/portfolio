@@ -3,7 +3,7 @@
         'name' => 'laravel/blank-react-starter-kit',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '013e84a53df22be91a0095e35ccc3988a6f9b527',
+        'reference' => '61d536645f9fad2c846676198dce4813081cf5ad',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -478,7 +478,7 @@
         'laravel/blank-react-starter-kit' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '013e84a53df22be91a0095e35ccc3988a6f9b527',
+            'reference' => '61d536645f9fad2c846676198dce4813081cf5ad',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

@@ -1,3 +1,4 @@
+import { fotoPessoal2 } from '../../../assets/imgs';
 import './about.css'; // Importando o CSS local
 
 const AboutSection = () => {
@@ -12,7 +13,7 @@ const AboutSection = () => {
             {/* O wrapper agora controla toda a mágica e os paddings */}
             <div className="about-img-wrapper">
               <img
-                src="src\assets\imgs\foto-pessoal-2.jpg" 
+                src={fotoPessoal2}
                 alt="Minha Foto" 
                 className="img-fluid about-img-custom" 
               />

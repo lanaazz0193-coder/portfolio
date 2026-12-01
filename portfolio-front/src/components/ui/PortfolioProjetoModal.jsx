@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import Modal from "./Modal";
+import { resolveImageUrl } from "../../assets/imgs";
 
 const CAMPOS_VAZIOS = {
   titulo: "",
@@ -176,7 +177,7 @@ const PortfolioProjetoModal = ({ aberto, onFechar, onSalvar, projeto, carregando
             <div>
               <p className="form-label fw-semibold small mb-2">Preview da imagem</p>
               <img
-                src={form.imagem}
+                src={resolveImageUrl(form.imagem)}
                 alt="Preview"
                 className="rounded"
                 style={{ maxHeight: "140px", objectFit: "cover", width: "100%" }}

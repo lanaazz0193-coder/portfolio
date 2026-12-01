@@ -3,6 +3,7 @@ import { Link } from "react-router";
 import "./project.css";
 import Card, { CardSkeleton } from "../../../ui/Card";
 import { projetoService } from "../../../../services/projetoService";
+import { bibliotecaProject } from "../../../../assets/imgs";
 
 /**
  * Constante que define os 3 estados possíveis da seção/cards de projetos:
@@ -70,7 +71,7 @@ const ProjectSection = () => {
             <div className="col-lg-7">
               <div className="project-img-wrapper">
                 <img
-                  src="/src/assets/imgs/biblioteca-project.jpg"
+                  src={bibliotecaProject}
                   className="img-fluid project-img-custom"
                   alt="Capa do Projeto Principal"
                 />
