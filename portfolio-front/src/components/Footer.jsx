@@ -1,4 +1,5 @@
 import { Link } from "react-router";
+import { logoBranca } from "../assets/imgs";
 import './footer.css'; // Importando o CSS local
 
 const Footer = () => {
@@ -25,13 +26,13 @@ const Footer = () => {
             <Link to="/" className="text-decoration-none d-flex flex-column align-items-start mb-4">
               
               {/* Logo */}
-              <img src="src\assets\imgs\logo-branca.png" alt="Logo da Ana" className="footer-logo mb-3" />
+              <img src={logoBranca} alt="Logo da Ana" className="footer-logo mb-3" />
               
 
-              <span className="fs-2 fw-bold f-white">Ana Lívia de Souza</span>
+              <span className="fs-2 fw-bold f-gothic f-white">Ana Lívia de Souza</span>
             </Link>
             
-            <p className="mb-4 lh-lg f-gray f-p bio-text">
+            <p className="mb-4 lh-lg f-gray f-p bio-text fst-italic">
               Desenvolvedora de Sistemas e futura pesquisadora ambiental.
             </p>
           </div>

@@ -1,3 +1,4 @@
+import { banner2 } from '../../../../assets/imgs';
 import './hero.css';
 
 const HeroSection = () => {
@@ -6,7 +7,7 @@ const HeroSection = () => {
 
       {/* Imagem banner (agora com CSS em vez de inline style) */}     
       <img 
-        src="src\assets\imgs\banner-2.jpg"
+        src={banner2}
         alt="Imagem de fundo" 
         className="position-absolute top-0 start-0 w-100 h-100 hero-bg-img"
       />
@@ -35,7 +36,7 @@ const HeroSection = () => {
             </div>
 
             {/* Título e subtítulo */}
-            <h1 className="display-3 fw-bold lh-sm mb-3 f-ballet f-white hero-title-glow">
+            <h1 className="display-3 fw-normal lh-sm mb-3 f-gothic f-white hero-title-glow">
               Ana - Souza
             </h1>
             

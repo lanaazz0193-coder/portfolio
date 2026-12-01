@@ -52,8 +52,11 @@
 
 /* Título com brilho sutil */
 .hero-title-glow {
+  font-family: 'Cinzel Decorative', serif;
+  font-weight: 400;
+  font-size: clamp(3.2rem, 7vw, 5.5rem);
   text-shadow: 0 0 20px rgba(236, 222, 196, 0.274);
-  letter-spacing: -1px;
+  letter-spacing: 2px;
 }
 
 /* Botão Principal */

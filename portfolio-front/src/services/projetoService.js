@@ -1,4 +1,5 @@
 import { api } from "./api";
+import { resolveImageUrl } from "../assets/imgs";
 
 /**
  * Normaliza os dados de um projeto vindo do banco de dados (seja via ProjetoResource ou direto do Model).
@@ -54,7 +55,7 @@ export function normalizeProjeto(item) {
     id: item.id,
     title: item.title ?? item.titulo ?? "Projeto sem título",
     text: item.text ?? item.descricao ?? "",
-    imageSrc: item.imageSrc ?? item.imagem ?? "",
+    imageSrc: resolveImageUrl(item.imageSrc ?? item.imagem ?? ""),
     linkUrl: item.linkUrl ?? item.link ?? "#",
     linkText: item.linkText ?? "Detalhes",
     tech: techList,
