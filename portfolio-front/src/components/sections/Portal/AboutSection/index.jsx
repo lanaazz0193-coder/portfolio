@@ -43,28 +43,28 @@ const AboutSection = () => {
           
           <div className="row g-4">
 
-            {/* Card 1 - HTML */}
+            {/* Card 1 - React */}
             <div className="col-sm-6 col-lg-3">
               <div className="card tech-card h-100 rounded-4 text-center p-4">
                 <div className="card-body p-0">
                   <div className="tech-icon-wrapper mb-4">
-                    <img src="https://placehold.co/40/B80A06/ecdec4?text=H5" alt="HTML" className="tech-icon-img" />
+                    <img src="https://placehold.co/40/B80A06/ecdec4?text=RE" alt="React" className="tech-icon-img" />
                   </div>
-                  <h5 className="fw-bold mb-3 f-white">HTML</h5>
-                  <p className="small mb-0 f-lightgray">Estrutura de páginas web com semântica.</p>
+                  <h5 className="fw-bold mb-3 f-white">React</h5>
+                  <p className="small mb-0 f-lightgray">Construção de interfaces modernas e componentes reutilizáveis.</p>
                 </div>
               </div>
             </div>
 
-            {/* Card 2 - CSS */}
+            {/* Card 2 - Laravel */}
             <div className="col-sm-6 col-lg-3">
               <div className="card tech-card h-100 rounded-4 text-center p-4">
                 <div className="card-body p-0">
                   <div className="tech-icon-wrapper mb-4">
-                    <img src="https://placehold.co/40/B80A06/ecdec4?text=CSS" alt="CSS" className="tech-icon-img" />
+                    <img src="https://placehold.co/40/B80A06/ecdec4?text=LV" alt="Laravel" className="tech-icon-img" />
                   </div>
-                  <h5 className="fw-bold mb-3 f-white">CSS</h5>
-                  <p className="small mb-0 f-lightgray">Estilização e layouts responsivos modernos.</p>
+                  <h5 className="fw-bold mb-3 f-white">Laravel</h5>
+                  <p className="small mb-0 f-lightgray">Desenvolvimento de APIs REST e sistemas back-end em PHP.</p>
                 </div>
               </div>
             </div>
