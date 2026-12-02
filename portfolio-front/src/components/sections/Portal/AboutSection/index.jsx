@@ -25,7 +25,7 @@ const AboutSection = () => {
             <span className="fw-bold text-uppercase small mb-2 d-block f-red" style={{ letterSpacing: '2px' }}>
               Sobre mim
             </span>
-            <h2 className="fw-bold mb-4 text-uppercase f-white display-5">Olá!</h2>
+            <h2 className="fw-bold mb-4 text-uppercase f-gothic f-white display-5">Olá!</h2>
             <p className="fs-5 lh-lg mb-5 f-gray">
               Sou uma jovem desenvolvedora apaixonada por tecnologia e inovação, trilhando os passos finais da minha formação básica e técnica na Escola Estadual Professora Sebastiana de Almeida e Silva. Como estudante do Ensino Médio Técnico Integral, dedico minha rotina ao curso de Desenvolvimento e Análise de Sistemas. É nesse ambiente dinâmico que aprimoro diariamente minhas habilidades analíticas e de programação, sempre com o objetivo de criar aplicações que façam a diferença e iniciar uma carreira de impacto na área de TI.
             </p>

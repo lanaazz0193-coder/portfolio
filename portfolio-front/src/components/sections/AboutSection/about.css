@@ -132,3 +132,12 @@
   margin: 5rem 0; /* Mantém um bom espaçamento entre as seções */
   opacity: 1; /* Remove a transparência padrão que o Bootstrap coloca nos <hr> */
 }
+
+/* Título com brilho sutil */
+.title-glow {
+  font-family: 'Cinzel Decorative', serif;
+  font-weight: 400;
+  font-size: clamp(3.2rem, 7vw, 5.5rem);
+  text-shadow: 0 0 20px rgba(236, 222, 196, 0.274);
+  letter-spacing: 2px;
+}

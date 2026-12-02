@@ -26,7 +26,7 @@ const ContactSection = () => {
           <span className="fw-bold text-uppercase small mb-2 d-block f-red" style={{ letterSpacing: '2px' }}>
             Contato
           </span>
-          <h2 className="display-6 fw-bold f-white">Vamos trabalhar juntos?</h2>
+          <h2 className="display-6 fw-bold f-gothic f-white">Vamos trabalhar juntos?</h2>
         </div>
 
         {/* --- Card de Contato --- */}

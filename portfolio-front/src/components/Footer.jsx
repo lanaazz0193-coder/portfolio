@@ -29,10 +29,10 @@ const Footer = () => {
               <img src={logoBranca} alt="Logo da Ana" className="footer-logo mb-3" />
               
 
-              <span className="fs-2 fw-bold f-white">Ana Lívia de Souza</span>
+              <span className="fs-2 fw-bold f-gothic f-white">Ana Lívia de Souza</span>
             </Link>
             
-            <p className="mb-4 lh-lg f-gray f-p bio-text">
+            <p className="mb-4 lh-lg f-gray f-p bio-text fst-italic">
               Desenvolvedora de Sistemas e futura pesquisadora ambiental.
             </p>
           </div>

@@ -58,7 +58,7 @@ const ProjectSection = () => {
           >
             Meu Portfólio
           </span>
-          <h2 className="display-6 fw-bold f-white mb-3">Projetos em Destaque</h2>
+          <h2 className="display-6 fw-bold f-gothic f-white mb-3">Projetos em Destaque</h2>
           <p className="fs-5 f-gray">
             Uma seleção dos meus melhores trabalhos e estudos de caso.
           </p>

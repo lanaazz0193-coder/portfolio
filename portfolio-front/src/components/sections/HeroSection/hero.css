@@ -51,7 +51,7 @@
 }
 
 /* Título com brilho sutil */
-.hero-title-glow {
+.title-glow {
   font-family: 'Cinzel Decorative', serif;
   font-weight: 400;
   font-size: clamp(3.2rem, 7vw, 5.5rem);
